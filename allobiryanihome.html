@@ -1,153 +1,308 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-	<title>AlloBiryani</title>
-	<style>
-	*{
-	margin:0;
-	padding:0;
-	}
-	header{
-	height:60px;
-	background:#262626;
-	padding:0 50px;
-	}
-	.allobiryani{
-	width:30%;
-	float:left;
-	color:#fff;
-	font-weight:bold;
-	text-transform:uppercase;
-	line-height:60px;
-	font-size:35px;
-	font-family:sans-serif;
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlloBiryani - Accueil</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- Réinitialisation et Standards Modernes --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.7;
+            /* L'image de fond est pour les autres pages,
+               celle-ci aura un fond blanc par défaut */
+        }
         
-	}
-	nav{
-	width:68%;
-	float:right;
-	}
-	nav ul{
-	list-style:none;
-	float:right;
-	}
-	nav ul li{
-	display: inline-block;
-	}
-	nav ul li a{
-	text-decoration: none;
-	color:#fff;
-	font-family:sans-serif;
-	font-weight:bold;
-	margin:0 10px;
-	line-height:60px;
-	text-transform:uppercase;
-	}
-        body{
-        font-family:'Open Sans', sans-serif;
-        background:url(biryani2.jpg);
-        background-position: center;
-        background-size: cover;
+        /* Body spécifique pour les pages avec l'image de fond */
+        body.with-bg {
+            background: url(biryani2.jpg) no-repeat center center fixed;
+            background-size: cover;
         }
-        h1{
-        font-size:40px;
-        color:#ff8000;
-        }
-        p{
-        font-size:20px;
-        color:#ffffff;
-        }
-        img{
-        width:25%;
-        margin:1px auto;
-        display:block;
-        }
-        p_{
-        font-size:20px;
-        color:#ffffff;
-        }
-	.banner{
-	height:100%;
-	}
-	.banner img{
-	width:100%;
-	height:90vh;
-	}
-	.content{
-	padding:5%;
-	}
-	.content p{
-	font-size:18px;
-	line-height:1.7;
-	font-family:sans-serif;
-	margin-bottom:50px;
-        }     
-	   
-      @media (max-width: 600px){
 
-	header {
-	 width: 100%;
-	 height: 100%;
-	 padding: 0;
-	 text-align: center;
-	}
-	.allobiryani {
-	 width: 100%;
-	 float: none;
-	}
-	nav {
-	 width: 100%;
-	 float: none;
-	}
-	nav ul li {
-	 display: block;
-	}
-	nav ul {
-	 float: none;
-	}
-	   }     
-	</style>
+        /* --- Header et Navigation (Style Commun) --- */
+        header {
+            height: 60px;
+            background: #262626;
+            padding: 0 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .allobiryani {
+            color: #fff;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 35px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px; /* Espace entre les liens */
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #ff8000; /* Couleur orange au survol */
+        }
+        
+        /* --- Page de Début (index.html) --- */
+        .banner {
+            height: 90vh; /* 90% de la hauteur de la fenêtre */
+            width: 100%;
+        }
+        .banner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Recadre sans déformer */
+        }
+        .index-content {
+            padding: 5%;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .index-content h2 {
+            font-size: 2.5rem; 
+            margin-bottom: 20px;
+            color: #333;
+        }
+        .index-content p {
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            color: #555; /* Couleur sombre pour fond blanc */
+        }
+
+        /* --- Styles de Contenu (Pages Home, About, Recipes) --- */
+        .content-box {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: rgba(0, 0, 0, 0.75); /* Fond noir semi-transparent */
+            border-radius: 8px;
+        }
+
+        .content-box h2 {
+            color: #ff8000;
+            font-size: 40px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .content-box h3 {
+            color: #ff8000;
+            font-size: 35px;
+            margin-top: 30px;
+            margin-bottom: 10px;
+        }
+
+        .content-box p {
+            font-size: 20px;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+
+        .content-box img {
+            width: 60%;
+            margin: 20px auto;
+            display: block;
+            border-radius: 5px;
+        }
+
+        .content-box hr {
+            border: none;
+            height: 2px;
+            background-color: #ff8000;
+            margin: 40px auto;
+            width: 80%;
+        }
+
+        /* --- Styles Page d'Accueil (Home) --- */
+        .content-box .subtitle {
+            text-align: center;
+            color: #fff;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .recipe-gallery {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .recipe-item {
+            width: 30%;
+            background-color: rgba(0, 0, 0, 0.4);
+            border-radius: 5px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+        .recipe-item:hover {
+            transform: scale(1.05);
+        }
+        .recipe-item a {
+            text-decoration: none;
+        }
+        .recipe-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            margin: 0;
+            border-radius: 5px 5px 0 0;
+        }
+        .recipe-item p {
+            padding: 15px;
+            font-size: 1rem;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        /* --- Styles Page Recettes (Recipes) --- */
+        .content-box ul {
+            list-style-type: disc;
+            list-style-position: inside;
+            color: #ffffff;
+            font-size: 1.1rem;
+            margin-top: 15px;
+            margin-bottom: 30px;
+            padding-left: 20px;
+        }
+        .content-box ul li {
+            margin-bottom: 8px;
+        }
+        .video-cta {
+            font-size: 1.5rem;
+            color: #ff8000;
+            font-weight: bold;
+            text-align: center;
+            border: 6px solid #ff3333;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 5px;
+        }
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            margin: 0 auto;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* --- Media Query (Responsive) --- */
+        @media (max-width: 700px) {
+            header {
+                height: auto;
+                flex-direction: column;
+                padding: 20px;
+            }
+            .allobiryani {
+                margin-bottom: 15px;
+            }
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+                width: 100%;
+            }
+            nav ul li {
+                text-align: center;
+            }
+            .banner {
+                height: 50vh;
+            }
+            .index-content {
+                padding: 8%;
+            }
+            .content-box {
+                margin: 20px 10px;
+                padding: 20px;
+            }
+            .content-box img {
+                width: 90%;
+            }
+            .recipe-item {
+                width: 100%;
+            }
+        }
+        @media (max-width: 900px) and (min-width: 701px) {
+            .recipe-item {
+                width: 45%;
+            }
+        }
+    </style>
 </head>
-<body>
-	<header>
-		<div class="allobiryani">
-			AlloBiryani
-		</div>
-		<nav>
-			<ul>
-				<li>
-					<a class="button" href="allobiryanihome.html"><strong>Home</strong></a>
-				</li>
+<body class="with-bg"> <header>
+        <h1 class="allobiryani">AlloBiryani</h1>
+        <nav>
+            <ul>
+                <li><a href="allobiryanihome.html">Home</a></li>
+                <li><a href="allobiryaniabout.html">About</a></li>
+                <li><a href="allobiryanirecipes.html">Recipes</a></li>
+            </ul>
+        </nav>
+    </header>
 
-				<li>
-					<a class="button" href="allobiryaniabout.html"><strong>About</strong></a>
-                                </li>
+    <main>
+        <div class="content-box">
+            
+            <h3 class="subtitle">BIENVENUE DANS LE MONDE DU BIRYANI !</h3>
+            
+            <h2>HOME</h2><br>
 
-				<li>
-					<a class="button" href="allobiryanirecipes.html"><strong>Recipes</strong></a>
-				</li>
+            <p>Comme vous le voyez devant vous, ce site vous permet de découvrir la nourriture traditionnelle de l'Inde. Le "Biryani" est un plat que vous allez sûrement adorer !</p> 
 
-			</ul>
-		</nav>
-	</header>
-	<div class="content">
-<marquee><h4>BIENVENUE DANS LE MONDE DE BIRYANI!!!!</h4></marquee>
-		<h1>HOME</h1><br>
+            <div class="recipe-gallery">
+                <div class="recipe-item">
+                    <a href="https://wallpapercave.com/wp/wp3053378.jpg" target="_blank">
+                        <img src="muttonbiryani.jpg" alt="Biryani au mouton (Mutton)">
+                        <p>Biryani au Mouton</p>
+                    </a>
+                </div>
+                <div class="recipe-item">
+                    <a href="https://thumbs.dreamstime.com/z/prawn-biryani-indian-jinga-36297289.jpg" target="_blank">
+                        <img src="prawnbiryani.jpg" alt="Biryani aux crevettes (Prawn)">
+                        <p>Biryani aux Crevettes</p>
+                    </a>
+                </div>
+                <div class="recipe-item">
+                    <a href="https://i.pinimg.com/originals/5d/27/f2/5d27f2fab56d424734e2a4a2b94dc5cd.jpg" target="_blank">
+                        <img src="vegbiryani.jpg" alt="Biryani végétarien (Veg)">
+                        <p>Biryani Végétarien</p>
+                    </a>
+                </div>
+            </div>
 
-		<p> Comme vous le voyez devant vous, ce site vous permet de savoir la nourriture <br> traditionel de l'Inde.</p> 
-
-<a href="https://wallpapercave.com/wp/wp3053378.jpg"><img src="muttonbiryani.jpg"></a><br>
-
-<p> "Biryani" plat indien que vous allez sûrement adorer, mais comme vous le pensiez,<br>
-
-<a href="https://thumbs.dreamstime.com/z/prawn-biryani-indian-jinga-36297289.jpg"><img src="prawnbiryani.jpg"></a><br>
-
-ce plat n'est pas représenter que avec du poulet mais aussi avec du <br>:boeuf,crevettes,mouton,végétérien,....</p>
-
-<a href="https://i.pinimg.com/originals/5d/27/f2/5d27f2fab56d424734e2a4a2b94dc5cd.jpg"><img src="vegbiryani.jpg"></a><br>
-
-<p> C'est pour cela que je vous ai créer ce site pour savoir plus d'infos sur le plat magique!</p>
-
-	
+            <p>Ce plat n'est pas seulement fait avec du poulet, mais aussi avec du bœuf, des crevettes, du mouton, ou en version végétarienne. C'est pour cela que j'ai créé ce site : pour vous donner plus d'infos sur ce plat magique !</p>
+        
+        </div>
+    </main>
 </body>
 </html>
